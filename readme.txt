@@ -79,3 +79,10 @@ ANTES DE ENTREGAR
   4. Ejecutar `make tgz` para generar ../practicafinal.tgz desde el
      directorio `practica_final` ya completo.
   5. Confirmar fecha de PRADO, registrar el equipo y reservar defensa.
+
+CONTROL DE VERSIONES (FUERA DEL FORMATO DE PRADO)
+  - Las decisiones de diseno, alternativas, pruebas y estado pendiente se
+    registran en doc/DECISIONES_TECNICAS.md.
+  - El procedimiento acordado para Git/GitHub esta en doc/COLABORACION_GIT.md.
+  - El repositorio se preparo localmente con commits; no afirmar que existe
+    un remoto hasta que se conecte y publique en GitHub.

@@ -1,3 +1,14 @@
+# Compilacion y generados
 build/
+*.o
+*.d
+*.exe
 *.tgz
+
+# Sistema operativo y editores
 .DS_Store
+__MACOSX/
+.vscode/
+.idea/
+__pycache__/
+*.pyc

@@ -60,7 +60,7 @@ clean:
 
 # Crear el TGZ de TODO el grupo solo cuando se hayan unido los otros módulos.
 tgz: clean
-	cd .. && tar zcvf practicafinal.tgz practica_final
+	cd .. && tar --exclude='practica_final/.git' --exclude='practica_final/.github' --exclude='practica_final/.gitignore' --exclude='practica_final/.DS_Store' -zcvf practicafinal.tgz practica_final
 
 .PHONY: all run test test-modelos test-datos test-integracion release doc clean tgz
 -include $(DEPS)
