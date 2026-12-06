@@ -15,6 +15,19 @@ git push -u origin main
 3. Invitar a Lucas y Víctor desde **Settings > Collaborators**. GitHub pedirá autenticación para publicar; no compartáis tokens ni contraseñas.
 4. Cada compañero clona el repo y trabaja en su rama. Si ya existe un repo del equipo, **no hagáis `push --force`** ni sobreescribáis su historial: habrá que integrar los cambios.
 
+## Primera publicación en GitHub (solo quien cree el repo)
+
+1. Crear un repositorio **privado y vacío** en GitHub, por ejemplo `ugr-ed-practica-final-2627`. No generar un README ni `.gitignore` desde GitHub: ya están incluidos.
+2. Descomprimir el ZIP que entregamos **con la carpeta `.git` incluida**, abrir una terminal dentro de `practica_final` y ejecutar:
+
+```bash
+git remote add origin https://github.com/TU_USUARIO/ugr-ed-practica-final-2627.git
+git push -u origin main
+```
+
+3. Invitar a Lucas y Víctor desde **Settings > Collaborators**. GitHub pedirá autenticación para publicar; no compartáis tokens ni contraseñas.
+4. Cada compañero clona el repo y trabaja en su rama. Si ya existe un repo del equipo, **no hagáis `push --force`** ni sobreescribáis su historial: habrá que integrar los cambios.
+
 ## Repositorio y ramas
 
 - Crear **repositorio privado** en GitHub. `main` refleja el estado integrado revisado, no significa que la aplicación ya funcione.
