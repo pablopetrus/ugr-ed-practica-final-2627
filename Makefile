@@ -50,7 +50,9 @@ $(BIN_DIR)/test_integracion: tests/test_integracion.cpp src/SistemaMatriculas.cp
 	$(CXX) -Iinclude $(CXXFLAGS) tests/test_integracion.cpp src/SistemaMatriculas.cpp src/Estudiante.cpp src/Asignatura.cpp -o $@
 
 release: CXXFLAGS := -std=c++17 -Wall -Wextra -pedantic -O2 -DNDEBUG
-release: clean all
+# `clean` debe terminar antes de iniciar la compilación, también con `make -j`.
+release: clean
+	$(MAKE) all
 
 doc: | $(DOC_DIR)
 	doxygen Doxyfile

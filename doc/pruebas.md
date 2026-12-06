@@ -10,16 +10,21 @@ Lucas y Victor integren y terminen sus modulos. No se declaran como ejecutadas.
 
 | Caso | Resultado esperado | Resultado observado |
 | --- | --- | --- |
-| `Asignatura` constructor/getters | Conserva codigo, nombre y creditos | OK (`make test-modelos`) |
-| Comparador `Asignatura` | Orden alfabetico por codigo | OK (`make test-modelos`) |
-| Asignatura repetida en `set` | No inserta dos veces el mismo codigo | OK (`make test-modelos`) |
-| Busqueda `set<Asignatura>` con constructor de codigo | `find(Asignatura("ED"))` encuentra ED | OK (`make test-modelos`) |
-| `Estudiante` constructor/getters | Conserva ID y nombre | OK (`make test-modelos`) |
-| Alta duplicada de asignatura en estudiante | 1a `true`, 2a `false`, una copia | OK (`make test-modelos`) |
-| Quitar asignatura existente/inexistente | `true` y despues `false` | OK (`make test-modelos`) |
-| Comparador `Estudiante` | Ordena por ID, no por nombre | OK (`make test-modelos`) |
-| `mostrar` de ambas clases | Incluye datos basicos en su salida | OK (`make test-modelos`) |
-| Datos de `data/` | 30 alumnos, 10 asignaturas, claves unicas, matriculas validas | OK (`make test-datos`) |
+| `Asignatura` constructor/getters | Conserva codigo, nombre y creditos | OK en GitHub Actions (`make test-modelos`) |
+| Comparador `Asignatura` | Orden alfabetico por codigo | OK en GitHub Actions (`make test-modelos`) |
+| Asignatura repetida en `set` | No inserta dos veces el mismo codigo | OK en GitHub Actions (`make test-modelos`) |
+| Busqueda `set<Asignatura>` con constructor de codigo | `find(Asignatura("ED"))` encuentra ED | OK en GitHub Actions (`make test-modelos`) |
+| `Estudiante` constructor/getters | Conserva ID y nombre | OK en GitHub Actions (`make test-modelos`) |
+| Alta duplicada de asignatura en estudiante | 1a `true`, 2a `false`, una copia | OK en GitHub Actions (`make test-modelos`) |
+| Quitar asignatura existente/inexistente | `true` y despues `false` | OK en GitHub Actions (`make test-modelos`) |
+| Comparador `Estudiante` | Ordena por ID, no por nombre | OK en GitHub Actions (`make test-modelos`) |
+| `mostrar` de ambas clases | Incluye datos basicos en su salida | OK en GitHub Actions (`make test-modelos`) |
+| Datos de `data/` | 30 alumnos, 10 asignaturas, claves unicas, matriculas validas | OK en GitHub Actions (`make test-datos`) |
+
+La evidencia publicada corresponde al workflow de GitHub Actions del commit
+`d6f21a9` (6 de diciembre de 2026). En la revisión local de esa fecha no se
+pudieron ejecutar `g++` ni GNU Make; por tanto, “OK” identifica la ejecución
+remota reproducible, no una ejecución local posterior.
 
 ## B. Pruebas de integracion pendientes
 
