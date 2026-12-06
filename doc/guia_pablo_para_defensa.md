@@ -173,9 +173,12 @@ modifique saltándose las operaciones previstas.
 **¿Qué tiene que pasar al dar de baja un alumno?** Desaparecer del mapa de
 estudiantes y de las listas de matriculados en todas sus asignaturas.
 
-**¿Qué parte hiciste tú y cuál hizo la IA?** Debes ser exacto: la ayuda de
-ChatGPT generó las implementaciones y las pruebas de tu parte, y tienes que
-revisarlas y comprenderlas para defenderlas. El `readme.txt` lo declara.
+**¿Cómo declarar el apoyo de IA?** Explica con precisión el uso de ChatGPT
+para planificar, NotebookLM para repasar conceptos y preparar un briefing de
+funciones, y Codex (modelo 6 Sol, modo alto) para ejecutar partes. Distingue
+lo que consta en el repositorio de lo que aún deben integrar los compañeros;
+revisa y comprende el código que vayas a defender.
+
 
 ## 9. La idea importante
 

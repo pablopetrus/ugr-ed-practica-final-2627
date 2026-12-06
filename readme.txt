@@ -61,13 +61,14 @@ COMPILAR / VERIFICAR (Ubuntu, g++)
   - Claude: se uso previamente para crear el esqueleto del proyecto, segun
     la informacion incluida en el readme original del equipo: carpetas,
     cabeceras, .cpp con TODO, Makefile, Doxyfile y plantillas.
-  - OpenAI ChatGPT: apoyo en la implementacion de las clases Asignatura y
-    Estudiante; generacion de datos ficticios, pruebas unitarias y de
-    integracion, validador de datos, comentarios, revision de Makefile y
-    Doxyfile y redaccion de documentacion.
-  - Motivo: acelerar tareas mecanicas y disponer de pruebas reproducibles.
-  - Verificacion: `make test` y revision del codigo fuente. Las pruebas de
-    integracion solo podran declararse superadas tras unir los modulos.
+  - ChatGPT: apoyo para planificar la forma de trabajar.
+  - NotebookLM: repaso de conceptos y redaccion de un briefing de las
+    funciones previstas.
+  - Codex (modelo 6 Sol, modo alto): ejecucion asistida de partes del
+    proyecto. El alcance se comprueba en el historial y en el codigo;
+    esta declaracion no atribuye a IA el trabajo pendiente de Lucas o Victor.
+  - Verificacion actual: `make test` superado en GitHub Actions para modelos
+    y datos. Compilacion completa e integracion pendientes.
   - Cada miembro debe completar el uso de IA en su propia parte y revisar
     esta descripcion antes de la entrega.
 

@@ -58,4 +58,4 @@ make tgz
 
 ## Uso de IA
 
-El esqueleto original declara apoyo previo de Claude. La implementación de la parte de Pablo, los datos, pruebas y documentación recibieron asistencia de ChatGPT. El detalle se conserva en `readme.txt` y `doc/DECISIONES_TECNICAS.md`. **Cada integrante debe confirmar su propio uso antes de la entrega**. No confundir código sugerido con una prueba de integración satisfactoria.
+El esqueleto original conserva su declaración previa sobre Claude. Para el trabajo descrito aquí se declara ChatGPT para planificar la forma de trabajar; NotebookLM para repasar conceptos y redactar un briefing de funciones; y Codex con el modelo 6 Sol en modo alto para ejecutar partes del proyecto. El alcance concreto y las comprobaciones figuran en `readme.txt`. Cada integrante debe confirmar su propia declaración antes de la entrega.

@@ -64,7 +64,9 @@ Pablo: clases base, datos, Makefile, Doxygen y pruebas. Lucas: `SistemaMatricula
 ## Herramientas de IA, atribución y verificación
 
 - **Claude:** el `readme.txt` del esqueleto original ya declara que se usó para preparar estructura e interfaces (afirmación heredada de ese fichero, que deberá confirmar el equipo).
-- **OpenAI ChatGPT:** asistió en implementación, datos ficticios, tests, validación, README, notas de diseño y preparación de un repositorio local con historia Git.
+- **ChatGPT:** apoyo para planificar la forma de trabajar.
+- **NotebookLM:** repaso de conceptos y preparación de un briefing de funciones.
+- **Codex (modelo 6 Sol, modo alto):** ejecución asistida de partes del proyecto. El historial Git y los resultados de las pruebas delimitan lo entregado; esta declaración no adjudica trabajo pendiente a Lucas o Víctor.
 - **Autoría y responsabilidad:** la solución debe ser revisada, ejecutada y defendida por el equipo. Las pruebas que no se han realizado se declaran pendientes. Cada integrante añadirá las herramientas que utilizó realmente en sus módulos.
 
 ## Decisiones aún abiertas del equipo
