@@ -27,7 +27,11 @@ make test-modelos    # clases Estudiante/Asignatura
 make test-datos      # integridad de los ficheros de entrada
 ```
 
-**Aún no se espera que `make` ni `make run` funcionen**: faltan fuentes de otros integrantes y código de `SistemaMatriculas`. Tras integrar, ejecutar `make clean && make`, `make test-integracion` y una prueba manual del menú. `make doc` requiere Doxygen instalado.
+**`make` y `make run` siguen pendientes de integración**: faltan fuentes de otros integrantes y código de `SistemaMatriculas`. Tras integrar, ejecutar `make clean && make`, `make test-integracion` y una prueba manual del menú. `make doc` requiere Doxygen instalado.
+
+## Compilación y ejecución final
+
+Cuando estén integradas las partes pendientes, ejecutar `make clean && make` y `make run` desde la raíz. El binario previsto es `build/bin/matriculas`. En esta revisión no se ha compilado el programa completo: `main.cpp` incluye cabeceras que aún no existen y `SistemaMatriculas.cpp` mantiene métodos `TODO`.
 
 ## Documentación útil
 

@@ -1,14 +1,35 @@
-# Compilacion y generados
+# Compilación y documentación generada
 build/
 *.o
+*.obj
 *.d
+*.a
+*.so
+*.dll
 *.exe
+*.out
 *.tgz
+html/
+latex/
 
-# Sistema operativo y editores
+# Temporales y editores
+*.tmp
+*.swp
+*.swo
+*~
 .DS_Store
+Thumbs.db
 __MACOSX/
 .vscode/
 .idea/
 __pycache__/
 *.pyc
+
+# Credenciales y configuración local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx

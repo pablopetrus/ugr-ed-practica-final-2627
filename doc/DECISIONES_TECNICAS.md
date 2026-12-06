@@ -42,7 +42,7 @@ Se prepararon **30 estudiantes, 10 asignaturas y 61 matrículas** válidas; el v
 
 ## Decisión 5: qué se ha probado y qué no
 
-**Probado en esta preparación local:** `make test` pasó, incluyendo pruebas de `Estudiante`/`Asignatura` y validador de los tres ficheros de datos.
+**Verificación de publicación (6 de diciembre de 2026):** `python tests/validar_datos.py` pasó: 30 estudiantes, 10 asignaturas y 61 matrículas. En el entorno local no están instalados `g++` ni GNU Make, por lo que `make test-modelos`, la compilación C++ y `make test-integracion` no se pudieron ejecutar aquí. El workflow de GitHub ejecuta `make test` en Ubuntu; su resultado debe comprobarse por separado. La afirmación anterior de que `make test` pasó corresponde a una preparación previa documentada, no a una ejecución local de esta revisión.
 
 **No verificado como completo:** compilación de toda la aplicación, menú, carga, borrados en cascada, módulos opcionales, tests de integración y salida Doxygen. Faltan implementaciones de Lucas y Víctor en el ZIP recibido; no es correcto declarar esos tests como superados.
 
@@ -56,6 +56,10 @@ Se prepararon **30 estudiantes, 10 asignaturas y 61 matrículas** válidas; el v
 | Listar todos los elementos de un contenedor ordenado | O(n) visitas más coste de impresión |
 
 Si la clave es `std::string`, cada comparación puede costar hasta O(longitud de la cadena); no debe confundirse número de comparaciones con coste total.
+
+## Reparto e integración
+
+Pablo: clases base, datos, Makefile, Doxygen y pruebas. Lucas: `SistemaMatriculas`, carga y módulos asignados en `readme.txt`. Víctor: interfaz y menú, con módulos asignados en `readme.txt`. El historial recibido acredita la preparación de la parte de Pablo y el esqueleto; no permite atribuir implementaciones futuras de Lucas o Víctor. Cada integrante revisará su atribución antes de la entrega.
 
 ## Herramientas de IA, atribución y verificación
 
