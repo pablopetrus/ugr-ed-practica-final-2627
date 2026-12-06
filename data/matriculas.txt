@@ -1,0 +1,4 @@
+# Formato: id;codigo    (RESPONSABLE: Pablo; incluir algún duplicado y algún id/código inexistente para probar)
+1;ED
+2;ED
+3;MP

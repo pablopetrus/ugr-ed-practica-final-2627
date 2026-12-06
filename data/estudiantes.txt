@@ -1,0 +1,4 @@
+# Formato: id;nombre    (RESPONSABLE: Pablo, ampliar a ~30)
+1;Ana García López
+2;Luis Martín Ruiz
+3;María Sánchez Pérez

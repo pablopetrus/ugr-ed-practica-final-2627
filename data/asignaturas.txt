@@ -1,0 +1,4 @@
+# Formato: codigo;nombre;creditos    (RESPONSABLE: Pablo, ampliar a ~10)
+ED;Estructuras de Datos;6
+MP;Metodología de la Programación;6
+EC;Estructura de Computadores;6
