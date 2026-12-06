@@ -1,16 +1,5 @@
-# =============================================================================
-#  Makefile - Práctica final ED (Sistema de gestión de matrículas)
-#  Compilador: g++ (GCC) en Ubuntu
-#
-#  Estructura:
-#    include/   cabeceras (.h)
-#    src/       fuentes (.cpp)
-#    data/      ficheros de datos
-#    doc/       documentación escrita (pruebas, eficiencia)
-#    build/     TODO lo generado (objetos, dependencias, ejecutable, doxygen)
-#               -> se puede borrar entero con `make clean`
-# =============================================================================
-
+# Práctica Final ED - Compilación completa y pruebas de la parte de Pablo
+# Se mantiene el contrato de include/, src/ y build/ acordado por el equipo.
 CXX      := g++
 CXXFLAGS := -std=c++17 -Wall -Wextra -pedantic -g
 CPPFLAGS := -Iinclude -MMD -MP
@@ -27,7 +16,6 @@ SRCS   := $(wildcard $(SRC_DIR)/*.cpp)
 OBJS   := $(SRCS:$(SRC_DIR)/%.cpp=$(OBJ_DIR)/%.o)
 DEPS   := $(OBJS:.o=.d)
 
-# ---- Objetivos principales ---------------------------------------------------
 all: $(TARGET)
 
 $(TARGET): $(OBJS) | $(BIN_DIR)
@@ -39,11 +27,28 @@ $(OBJ_DIR)/%.o: $(SRC_DIR)/%.cpp | $(OBJ_DIR)
 $(OBJ_DIR) $(BIN_DIR) $(DOC_DIR):
 	mkdir -p $@
 
-# ---- Utilidades --------------------------------------------------------------
 run: $(TARGET)
 	./$(TARGET)
 
-# Compilación optimizada (para medir tiempos en el análisis de eficiencia)
+# Pruebas aisladas: no dependen de SistemaMatriculas ni del menú sin terminar.
+test-modelos: $(BIN_DIR)/test_modelos
+	./$(BIN_DIR)/test_modelos
+
+$(BIN_DIR)/test_modelos: tests/test_modelos.cpp src/Estudiante.cpp src/Asignatura.cpp include/Estudiante.h include/Asignatura.h | $(BIN_DIR)
+	$(CXX) -Iinclude $(CXXFLAGS) tests/test_modelos.cpp src/Estudiante.cpp src/Asignatura.cpp -o $@
+
+test-datos:
+	python3 tests/validar_datos.py
+
+test: test-modelos test-datos
+
+# Ejecutar solo al estar implementado SistemaMatriculas.cpp por Lucas.
+test-integracion: $(BIN_DIR)/test_integracion
+	./$(BIN_DIR)/test_integracion
+
+$(BIN_DIR)/test_integracion: tests/test_integracion.cpp src/SistemaMatriculas.cpp src/Estudiante.cpp src/Asignatura.cpp include/SistemaMatriculas.h | $(BIN_DIR)
+	$(CXX) -Iinclude $(CXXFLAGS) tests/test_integracion.cpp src/SistemaMatriculas.cpp src/Estudiante.cpp src/Asignatura.cpp -o $@
+
 release: CXXFLAGS := -std=c++17 -Wall -Wextra -pedantic -O2 -DNDEBUG
 release: clean all
 
@@ -53,11 +58,9 @@ doc: | $(DOC_DIR)
 clean:
 	rm -rf $(BUILD_DIR)
 
-# Empaqueta la entrega en ../practicafinal.tgz (sin build/)
+# Crear el TGZ de TODO el grupo solo cuando se hayan unido los otros módulos.
 tgz: clean
 	cd .. && tar zcvf practicafinal.tgz practica_final
 
-.PHONY: all run release doc clean tgz
-
-# Dependencias automáticas de cabeceras (generadas por -MMD -MP)
+.PHONY: all run test test-modelos test-datos test-integracion release doc clean tgz
 -include $(DEPS)

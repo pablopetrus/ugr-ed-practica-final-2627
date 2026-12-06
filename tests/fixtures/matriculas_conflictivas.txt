@@ -1,0 +1,5 @@
+# Casos de prueba para revisar el cargador; NO usar como datos de arranque normales.
+1;ED
+1;ED
+999;ED
+1;ZZ

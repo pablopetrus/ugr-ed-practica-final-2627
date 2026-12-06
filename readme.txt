@@ -1,28 +1,81 @@
-PRÁCTICA FINAL ED - SISTEMA DE GESTIÓN DE MATRÍCULAS
-Grupo: Lucas Aguayo Moreno, Victor ..., Pablo ...
+PRACTICA FINAL ED - SISTEMA DE GESTION DE MATRICULAS
+Estado de este paquete: PARTE DE PABLO PREPARADA PARA INTEGRACION.
+NO ES TODAVIA LA ENTREGA FINAL DEL EQUIPO.
 
-COMPILAR Y EJECUTAR (Ubuntu, g++)
-  make          -> compila; todo lo generado va a build/ (ejecutable: build/bin/matriculas)
-  make run      -> compila y ejecuta con los ficheros de data/
-  make doc      -> genera la documentación Doxygen en build/doc/html (sudo apt install doxygen)
-  make release  -> compila optimizado (-O2) para medir tiempos
-  make clean    -> borra build/ entero
-  make tgz      -> limpia y crea ../practicafinal.tgz
+Equipo (confirmar nombre completo de todos antes de enviar):
+- Lucas Aguayo Moreno
+- Victor [completar apellidos]
+- Pablo Contreras Perez
 
-1. QUÉ SE HA HECHO Y CÓMO (incluyendo referencias)
-   ...
+ESTRUCTURA
+  include/       clases y contratos .h
+  src/           implementaciones .cpp
+  data/          datos ficticios para pruebas
+  tests/         pruebas y casos conflictivos
+  doc/           arquitectura, plan de pruebas y eficiencia (esta ultima por Lucas)
+  build/         generados: no se incluyen en la entrega
 
-2. PARTICIPACIÓN DE CADA MIEMBRO
-   - Lucas: SistemaMatriculas, carga de ficheros, análisis de eficiencia, módulo ListaEspera
-   - Victor: menú interactivo y control de errores, módulos Estadisticas, Expedientes, Historial
-   - Pablo: clases Estudiante y Asignatura, ficheros de datos, Makefile/Doxyfile, pruebas
-   - Todos: integración y pruebas finales
+COMPILAR / VERIFICAR (Ubuntu, g++)
+  make test          -> pruebas de clases de Pablo + datos (se puede ejecutar ya)
+  make test-modelos  -> comprueba Estudiante y Asignatura de forma aislada
+  make test-datos    -> comprueba la integridad de los ficheros
+  make               -> compila el sistema completo (PENDIENTE de Lucas y Victor)
+  make run           -> ejecuta el menu (PENDIENTE de integracion)
+  make test-integracion -> comprueba SistemaMatriculas (PENDIENTE de Lucas)
+  make doc           -> documentacion Doxygen HTML (requiere doxygen instalado)
+  make clean         -> borra compilados
+  make tgz           -> genera ../practicafinal.tgz (solo usar con proyecto ya integrado)
 
-3. QUÉ NO FUNCIONA
-   ...
+1. QUE SE HA HECHO Y COMO
+  Pablo:
+  - Implementados Estudiante y Asignatura: constructores, getters, mostrar,
+    comparadores por identificador y operaciones de set sin duplicados.
+  - Datos: 30 estudiantes, 10 asignaturas y matriculas ficticias coherentes.
+  - Revisados Makefile y Doxyfile y añadidos comandos de prueba independientes.
+  - Preparado plan de pruebas, pruebas unitarias, validacion de datos y un
+    test de integracion para usar cuando el proyecto del equipo este unido.
+  - En doc/arquitectura.md figura el criterio de orden, las estructuras
+    usadas, las invariantes y el coste de las operaciones de Pablo.
+  Referencias:
+  - Guion "Practica Final: Sistema de gestion de matriculas universitarias",
+    DECSAI, Universidad de Granada, curso 2026/27.
+  - Biblioteca estandar de C++ (std::set, std::map, std::string).
+  - Documentacion Doxygen (https://www.doxygen.nl/).
 
-4. USO DE LLM
-   - Claude: generó el esqueleto inicial del proyecto (estructura de carpetas,
-     cabeceras .h con la interfaz acordada, ficheros .cpp vacíos, Makefile,
-     Doxyfile y plantillas de doc/). Justificación: ...
-   - (cada miembro añade aquí dónde y para qué lo ha usado)
+2. REPARTO DE TRABAJO / ESTADO
+  Lucas: SistemaMatriculas, carga de ficheros, eficiencia, ListaEspera.
+         PENDIENTE en el esqueleto recibido.
+  Victor: main/menu, control de errores, Estadisticas, Expedientes, Historial.
+          PENDIENTE en el esqueleto recibido.
+  Pablo: modelos, datos, Makefile, Doxyfile y pruebas - PREPARADO.
+  Todos: integracion, verificacion final y defensa - PENDIENTE.
+
+3. QUE NO FUNCIONA (EN ESTE PAQUETE)
+  - SistemaMatriculas.cpp sigue con metodos TODO que devuelven false.
+  - main.cpp necesita cabeceras opcionales de Victor que aun no estan.
+  - Por lo anterior NO se afirma que el menu ni el sistema integrado compilen.
+  - No se ha generado HTML con Doxygen en este entorno si el ejecutable
+    no esta instalado. El Doxyfile queda preparado para hacerlo.
+
+4. USO DE MODELOS DE LENGUAJE (LLM) - TRANSPARENCIA OBLIGATORIA
+  - Claude: se uso previamente para crear el esqueleto del proyecto, segun
+    la informacion incluida en el readme original del equipo: carpetas,
+    cabeceras, .cpp con TODO, Makefile, Doxyfile y plantillas.
+  - OpenAI ChatGPT: apoyo en la implementacion de las clases Asignatura y
+    Estudiante; generacion de datos ficticios, pruebas unitarias y de
+    integracion, validador de datos, comentarios, revision de Makefile y
+    Doxyfile y redaccion de documentacion.
+  - Motivo: acelerar tareas mecanicas y disponer de pruebas reproducibles.
+  - Verificacion: `make test` y revision del codigo fuente. Las pruebas de
+    integracion solo podran declararse superadas tras unir los modulos.
+  - Cada miembro debe completar el uso de IA en su propia parte y revisar
+    esta descripcion antes de la entrega.
+
+ANTES DE ENTREGAR
+  1. Integrar implementaciones de Lucas y Victor sin perder esta version.
+  2. Ejecutar `make clean && make`, `make test`, `make test-integracion`,
+     `make doc` (si doxygen esta instalado) y probar el menu manualmente.
+  3. Completar nombres, responsabilidades reales y estado de incidencias.
+  4. Ejecutar `make tgz` para generar ../practicafinal.tgz desde el
+     directorio `practica_final` ya completo.
+  5. Confirmar fecha de PRADO, registrar el equipo y reservar defensa.
